@@ -13,3 +13,7 @@ Each plugin is just an Object with various functions of different names that the
 * **process** (REQUIRED) -- passed in a single layer element, this function is called near the beginning of the *start()* function, and should be used to do any one-time initialization processing of the layer's contents in order to set everything up for animation. (In the case of the split-spans plugin, each word/letter is wrapped into an individual animated span tag by its process function.)
 * **preCheck** (optional) -- this function is passed three arguments: a hash object with various calculated values about the current layer; the event that caused the call of this function; and the actual layer element. The function is called when the layer in question is about ready to be displayed, and gives your code a chance to start up any animations that the regular code cannot handle. The function should pass back a Boolean value that indicates whether or not your code handled the animation; if the value is false, the code assumes that the plugin has taken care of all animations, and does not process the layer any further.
 * **fadeOut** (optional) -- this function is called **after** the given layer has faded out, and allows your code to reset the state of the layer, in anticipation of the next time this layer is displayed.
+
+### Restrictions
+
+Right now there are only two plugins implemented, so the code doesn't really take into account the possibility of even more plugins. But this may change in the future if there is motivation to add more.
