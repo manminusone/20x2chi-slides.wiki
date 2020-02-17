@@ -1,1 +1,3 @@
 Welcome to the 20x2chi-slides wiki! Even more detail about the inner workings is documented here. This is specifically for developers who want to work on the JavaScript code.
+
+Right now the only technical docs are for the [internal plugins.](/manminusone/20x2chi-slides/wiki/Plugins) That section is for implementing new behavior that is not directly for animation. For example, there's a plugin that sets up the "split spans" in an HTML slide. 
